@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Kuenda Serviços</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h2>KUENDA SERVIÇOS</h2>
+
+<nav>
+
+<button onclick="mostrar('home')">
+Início
+</button>
+
+<button onclick="mostrar('login')">
+Login
+</button>
+
+<button onclick="mostrar('registo')">
+Registar
+</button>
+
+<button onclick="mostrar('vendedor')">
+Vendedor
+</button>
+
+<button onclick="mostrar('produtos')">
+Produtos
+</button>
+
+<button onclick="mostrar('historico')">
+Histórico
+</button>
+
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<section id="home" class="pagina active">
+
+<h1>
+Bem-vindo ao Kuenda Serviços
+</h1>
+
+<p>
+Marketplace digital de serviços e produtos.
+</p>
+
+</section>
+
+<!-- LOGIN -->
+
+<section id="login" class="pagina">
+
+<h2>Login</h2>
+
+<input
+type="email"
+id="loginEmail"
+placeholder="Email">
+
+<input
+type="password"
+id="loginSenha"
+placeholder="Senha">
+
+<button onclick="login()">
+Entrar
+</button>
+
+</section>
+
+<!-- REGISTO -->
+
+<section id="registo" class="pagina">
+
+<h2>Criar Conta</h2>
+
+<input
+id="nome"
+placeholder="Nome">
+
+<input
+id="email"
+placeholder="Email">
+
+<input
+id="senha"
+type="password"
+placeholder="Senha">
+
+<select id="tipo">
+
+<option value="cliente">
+Cliente
+</option>
+
+<option value="vendedor">
+Vendedor
+</option>
+
+</select>
+
+<button onclick="registar()">
+Registar
+</button>
+
+</section>
+
+<!-- VENDEDOR -->
+
+<section id="vendedor"
+class="pagina">
+
+<h2>
+Adicionar Produto
+</h2>
+
+<input
+id="nomeProduto"
+placeholder="Nome produto">
+
+<input
+id="descricaoProduto"
+placeholder="Descrição">
+
+<input
+id="precoProduto"
+placeholder="Preço">
+
+<input
+type="file"
+id="imagemProduto"
+name="imagem"
+>
+
+
+<button onclick="adicionarProduto()">
+Adicionar
+</button>
+<div id="listaProdutos"></div>
+
+</section>
+
+<!-- PRODUTOS -->
+
+<section id="produtos"
+class="pagina">
+
+<h2>
+Nossos Produtos
+</h2>
+
+<div id="lista-produtos">
+</div>
+
+</section>
+
+<!-- HISTÓRICO -->
+
+<section id="historico"
+class="pagina">
+
+<h2>
+Meu Histórico
+</h2>
+
+<div id="historico-container" class="produtos-container">
+</div>
+
+</section>
+
+
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/produtos.js"></script>
+<script src="js/marcacoes.js"></script>
+<script src="js/historico.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>cde
